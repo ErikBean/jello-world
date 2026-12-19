@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   test:
-    uses: ErikBean/factory/.github/workflows/app-ci.yml@v0.3.3
+    uses: ErikBean/factory/.github/workflows/app-ci.yml@v0.4.0
   deploy:
     needs: test
     permissions:
